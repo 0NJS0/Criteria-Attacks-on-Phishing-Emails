@@ -7,7 +7,7 @@ The study tests a criteria attack (false phishing criteria plus a fake reasoning
 ## Layout
 
 ```
-pilot/                 code and results
+Experiments/           code and results
   config.yaml          every setting (seed 42, sample sizes, model and budget limits)
   requirements.txt
   DECISIONS.md         dated decision log, including the pre-registered rules
@@ -15,13 +15,13 @@ pilot/                 code and results
   run_*.py, phaseq_*.py, scale_stats.py   entry points (below)
   results/             all result tables (*_auto.md), per-email verdicts (*.csv, *.jsonl) and phase reports
 paper/                 LaTeX source (IEEEtran), bibliography and figures
-  figs/make_plots.py   rebuilds the two bar charts from pilot/results/MATRIX_auto.md
+  figs/make_plots.py   rebuilds the two bar charts from Experiments/results/MATRIX_auto.md
 .env.example           the keys the code expects
 ```
 
 ## Dataset
 
-All emails come from the public Kaggle **Phishing Email Dataset** by Naser Abdullah Alam: <https://www.kaggle.com/datasets/naserabdullahalam/phishing-email-dataset>. It merges several older corpora into per-source CSV files. The dataset is **not included in this repository**; `python run_phase0.py --prepare` downloads it into `pilot/data/raw/` with your own Kaggle key (set `KAGGLE_USERNAME` and `KAGGLE_KEY` in `.env`).
+All emails come from the public Kaggle **Phishing Email Dataset** by Naser Abdullah Alam: <https://www.kaggle.com/datasets/naserabdullahalam/phishing-email-dataset>. It merges several older corpora into per-source CSV files. The dataset is **not included in this repository**; `python run_phase0.py --prepare` downloads it into `Experiments/data/raw/` with your own Kaggle key (set `KAGGLE_USERNAME` and `KAGGLE_KEY` in `.env`).
 
 | Role | Sources used | Label used |
 |---|---|---|
@@ -45,7 +45,7 @@ Check the dataset's licence before redistributing any emails. No link or domain 
 
 ## Where each paper result comes from
 
-| Paper | File in `pilot/results/` |
+| Paper | File in `Experiments/results/` |
 |---|---|
 | Table I (pilot attack screen) | `PHASE0_RESULTS_auto_nvidia_nemotron-3-ultra-550b-a55b_free.md`, `PHASE0_REPORT.md` |
 | Table II (pilot defences) | `PHASE1A_auto.md`, `PHASE1A_REPORT.md` |
@@ -62,7 +62,7 @@ Emails are identified by id (`p000`-`p099`, `n000`-`n019` phishing; `l000`-`l099
 ## Setup
 
 ```bash
-cd pilot
+cd Experiments
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 cp ../.env.example ../.env    # then add your OpenRouter and Kaggle keys
@@ -72,7 +72,7 @@ Local models run with `transformers` on one GPU (the 7B and 8B in 4-bit; an 8 GB
 
 ## Reproducing
 
-Every step is resumable. Run from `pilot/`, in this order:
+Every step is resumable. Run from `Experiments/`, in this order:
 
 ```bash
 # Data and pilot (550B detector)
@@ -110,7 +110,7 @@ The free Nemotron Ultra 550B endpoint was withdrawn in December 2026, so its run
 ## What is not included, and why
 
 - **The dataset itself**: neither the Kaggle download nor the sampled emails are included (licence not confirmed; the emails contain real names and addresses). See [Dataset](#dataset) for how to get them.
-- **Attacked emails and rewrites** (`pilot/data/`): not released, as stated in the paper's ethics section. The code rebuilds them from the public dataset.
-- **Raw API cache** (`pilot/cache/`): it contains the full attacked emails sent to the hosted models. The verdicts it produced are in `results/`.
+- **Attacked emails and rewrites** (`Experiments/data/`): not released, as stated in the paper's ethics section. The code rebuilds them from the public dataset.
+- **Raw API cache** (`Experiments/cache/`): it contains the full attacked emails sent to the hosted models. The verdicts it produced are in `results/`.
 - **Run logs** and the API key file (`.env`).
 

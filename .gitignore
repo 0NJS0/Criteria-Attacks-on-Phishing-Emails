@@ -1,8 +1,8 @@
 .env
-pilot/data/
-pilot/cache/
-pilot/logs/
-pilot/.venv/
+Experiments/data/
+Experiments/cache/
+Experiments/logs/
+Experiments/.venv/
 __pycache__/
 *.aux
 *.bbl

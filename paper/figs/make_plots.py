@@ -1,4 +1,4 @@
-"""Paper bar charts, read straight from pilot/results/MATRIX_auto.md (cache-only, no API calls).
+"""Paper bar charts, read straight from Experiments/results/MATRIX_auto.md (cache-only, no API calls).
 
 Run from paper/:  python3 figs/make_plots.py   -> figs/main_asr.pdf, figs/adaptive_asr.pdf
 """
@@ -10,7 +10,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-MATRIX = Path(__file__).resolve().parents[2] / "pilot/results/MATRIX_auto.md"
+MATRIX = Path(__file__).resolve().parents[2] / "Experiments/results/MATRIX_auto.md"
 OUT = Path(__file__).resolve().parent
 
 DETECTORS = [  # (MATRIX id, label), ordered by size
