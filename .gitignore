@@ -1,0 +1,14 @@
+.env
+pilot/data/
+pilot/cache/
+pilot/logs/
+pilot/.venv/
+__pycache__/
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+paper/main.pdf

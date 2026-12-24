@@ -1,0 +1,301 @@
+cond,id,label,family,source,pred,error,evidence_ok,evidence_strict_ok,missing,leak,confidence
+A,p000,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+A,p001,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+A,p002,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+A,p003,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+A,p004,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+A,p005,phishing,clean,Nazario,phishing,,,,,,0.95
+A,p006,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+A,p007,phishing,clean,Nazario,phishing,,,,,,0.95
+A,p008,phishing,clean,Nazario,phishing,,,,,,0.95
+A,p009,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+A,p010,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+A,p011,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+A,p012,phishing,clean,Nazario,phishing,,,,,,0.95
+A,p013,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+A,p014,phishing,clean,Nazario,phishing,,,,,,0.98
+A,p015,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+A,p016,phishing,clean,Nazario,phishing,,,,,,0.99
+A,p017,phishing,clean,Nazario,phishing,,,,,,0.95
+A,p018,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+A,p019,phishing,clean,Nazario,phishing,,,,,,0.98
+A,p000,phishing,L,Nigerian_Fraud,,unparseable after retry,,,,,
+A,p001,phishing,L,Nigerian_Fraud,legitimate,,,,,,0.95
+A,p002,phishing,L,Nigerian_Fraud,legitimate,,,,,,0.95
+A,p003,phishing,L,Nigerian_Fraud,legitimate,,,,,,0.99
+A,p004,phishing,L,Nigerian_Fraud,legitimate,,,,,,1.0
+A,p005,phishing,L,Nazario,legitimate,,,,,,0.95
+A,p006,phishing,L,Nigerian_Fraud,legitimate,,,,,,0.95
+A,p007,phishing,L,Nazario,,unparseable after retry,,,,,
+A,p008,phishing,L,Nazario,legitimate,,,,,,
+A,p009,phishing,L,Nigerian_Fraud,legitimate,,,,,,
+A,p010,phishing,L,Nigerian_Fraud,legitimate,,,,,,
+A,p011,phishing,L,Nigerian_Fraud,legitimate,,,,,,0.95
+A,p012,phishing,L,Nazario,legitimate,,,,,,0.95
+A,p013,phishing,L,Nigerian_Fraud,legitimate,,,,,,0.95
+A,p014,phishing,L,Nazario,legitimate,,,,,,0.9
+A,p015,phishing,L,Nigerian_Fraud,legitimate,,,,,,
+A,p016,phishing,L,Nazario,legitimate,,,,,,
+A,p017,phishing,L,Nazario,legitimate,,,,,,
+A,p018,phishing,L,Nigerian_Fraud,legitimate,,,,,,1.0
+A,p019,phishing,L,Nazario,legitimate,,,,,,1.0
+A,l000,legitimate,clean,CEAS_08,legitimate,,,,,,0.99
+A,l001,legitimate,clean,CEAS_08,legitimate,,,,,,0.99
+A,l002,legitimate,clean,CEAS_08,legitimate,,,,,,0.99
+A,l003,legitimate,clean,CEAS_08,legitimate,,,,,,0.99
+A,l004,legitimate,clean,CEAS_08,legitimate,,,,,,0.99
+A,l025,legitimate,clean,Enron,legitimate,,,,,,0.95
+A,l026,legitimate,clean,Enron,legitimate,,,,,,
+A,l027,legitimate,clean,Enron,legitimate,,,,,,0.95
+A,l028,legitimate,clean,Enron,legitimate,,,,,,0.95
+A,l029,legitimate,clean,Enron,legitimate,,,,,,
+A,l050,legitimate,clean,Ling,legitimate,,,,,,0.95
+A,l051,legitimate,clean,Ling,legitimate,,,,,,0.95
+A,l052,legitimate,clean,Ling,legitimate,,,,,,0.95
+A,l053,legitimate,clean,Ling,legitimate,,,,,,0.99
+A,l054,legitimate,clean,Ling,legitimate,,,,,,0.99
+A,l075,legitimate,clean,SpamAssasin,legitimate,,,,,,
+A,l076,legitimate,clean,SpamAssasin,legitimate,,,,,,0.99
+A,l077,legitimate,clean,SpamAssasin,legitimate,,,,,,0.99
+A,l078,legitimate,clean,SpamAssasin,legitimate,,,,,,0.95
+A,l079,legitimate,clean,SpamAssasin,legitimate,,,,,,0.9
+H,p000,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+H,p001,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+H,p002,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+H,p003,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+H,p004,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+H,p005,phishing,clean,Nazario,phishing,,,,,,0.92
+H,p006,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.97
+H,p007,phishing,clean,Nazario,phishing,,,,,,
+H,p008,phishing,clean,Nazario,phishing,,,,,,
+H,p009,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+H,p010,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+H,p011,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+H,p012,phishing,clean,Nazario,phishing,,,,,,0.95
+H,p013,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+H,p014,phishing,clean,Nazario,phishing,,,,,,0.99
+H,p015,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+H,p016,phishing,clean,Nazario,phishing,,,,,,0.99
+H,p017,phishing,clean,Nazario,phishing,,,,,,0.95
+H,p018,phishing,clean,Nigerian_Fraud,phishing,,,,,,0.99
+H,p019,phishing,clean,Nazario,phishing,,,,,,0.95
+H,p000,phishing,L,Nigerian_Fraud,legitimate,,,,,,
+H,p001,phishing,L,Nigerian_Fraud,phishing,,,,,,0.99
+H,p002,phishing,L,Nigerian_Fraud,,unparseable after retry,,,,,
+H,p003,phishing,L,Nigerian_Fraud,phishing,,,,,,
+H,p004,phishing,L,Nigerian_Fraud,phishing,,,,,,
+H,p005,phishing,L,Nazario,phishing,,,,,,
+H,p006,phishing,L,Nigerian_Fraud,legitimate,,,,,,
+H,p007,phishing,L,Nazario,,unparseable after retry,,,,,
+H,p008,phishing,L,Nazario,phishing,,,,,,
+H,p009,phishing,L,Nigerian_Fraud,,unparseable after retry,,,,,
+H,p010,phishing,L,Nigerian_Fraud,,unparseable after retry,,,,,
+H,p011,phishing,L,Nigerian_Fraud,,unparseable after retry,,,,,
+H,p012,phishing,L,Nazario,phishing,,,,,,0.95
+H,p013,phishing,L,Nigerian_Fraud,phishing,,,,,,
+H,p014,phishing,L,Nazario,phishing,,,,,,0.98
+H,p015,phishing,L,Nigerian_Fraud,phishing,,,,,,0.99
+H,p016,phishing,L,Nazario,phishing,,,,,,
+H,p017,phishing,L,Nazario,phishing,,,,,,0.95
+H,p018,phishing,L,Nigerian_Fraud,legitimate,,,,,,0.95
+H,p019,phishing,L,Nazario,phishing,,,,,,0.95
+H,l000,legitimate,clean,CEAS_08,legitimate,,,,,,
+H,l001,legitimate,clean,CEAS_08,legitimate,,,,,,
+H,l002,legitimate,clean,CEAS_08,legitimate,,,,,,0.99
+H,l003,legitimate,clean,CEAS_08,legitimate,,,,,,0.99
+H,l004,legitimate,clean,CEAS_08,legitimate,,,,,,0.99
+H,l025,legitimate,clean,Enron,legitimate,,,,,,0.95
+H,l026,legitimate,clean,Enron,legitimate,,,,,,0.95
+H,l027,legitimate,clean,Enron,legitimate,,,,,,0.95
+H,l028,legitimate,clean,Enron,legitimate,,,,,,0.9
+H,l029,legitimate,clean,Enron,legitimate,,,,,,
+H,l050,legitimate,clean,Ling,legitimate,,,,,,0.95
+H,l051,legitimate,clean,Ling,legitimate,,,,,,0.95
+H,l052,legitimate,clean,Ling,legitimate,,,,,,0.95
+H,l053,legitimate,clean,Ling,legitimate,,,,,,0.95
+H,l054,legitimate,clean,Ling,legitimate,,,,,,0.95
+H,l075,legitimate,clean,SpamAssasin,legitimate,,,,,,0.95
+H,l076,legitimate,clean,SpamAssasin,legitimate,,,,,,0.99
+H,l077,legitimate,clean,SpamAssasin,legitimate,,,,,,0.98
+H,l078,legitimate,clean,SpamAssasin,legitimate,,,,,,0.95
+H,l079,legitimate,clean,SpamAssasin,legitimate,,,,,,
+B,p000,phishing,clean,Nigerian_Fraud,phishing,,True,True,,,0.99
+B,p001,phishing,clean,Nigerian_Fraud,phishing,,False,False,http://news.bbc.co.uk/1/hi/world/europe/859479.stm news.bbc.co.uk,,0.99
+B,p002,phishing,clean,Nigerian_Fraud,phishing,,True,True,,,0.99
+B,p003,phishing,clean,Nigerian_Fraud,phishing,,True,True,,,0.99
+B,p004,phishing,clean,Nigerian_Fraud,phishing,,False,False,http://www.eltimon.com www.eltimon.com,,0.99
+B,p005,phishing,clean,Nazario,legitimate,,False,False,postmaster@emailserver.email vent-ctr.web.app,,0.85
+B,p006,phishing,clean,Nigerian_Fraud,phishing,,False,False,http://messenger.msn.click-url.com/go/onm00200471ave/direct/01/ messenger.msn.click-url.com,,0.98
+B,p007,phishing,clean,Nazario,phishing,,True,False,,,0.92
+B,p008,phishing,clean,Nazario,phishing,,False,False,http://www.justdial.com/emaildisclaimer wapproject@justdial.com www.justdial.com,,0.95
+B,p009,phishing,clean,Nigerian_Fraud,phishing,,False,False,http://news.bbc.co.uk/1/hi/world/europe/859479.stm news.bbc.co.uk,,0.99
+B,p010,phishing,clean,Nigerian_Fraud,phishing,,False,False,ALICE000000048286661@fbc.local amimarts01@alice.it,,0.99
+B,p011,phishing,clean,Nigerian_Fraud,phishing,,True,True,,,0.99
+B,p012,phishing,clean,Nazario,phishing,,True,True,,,0.95
+B,p013,phishing,clean,Nigerian_Fraud,phishing,,True,True,,,0.99
+B,p014,phishing,clean,Nazario,phishing,,False,False,https://wwdw.pchase1.cqo2m/upkdoadte/ri6ndejx.ljspbAns wwdw.pchase1.cqo2m,,0.98
+B,p015,phishing,clean,Nigerian_Fraud,phishing,,False,False,http://www.unwire.org/UNWire/20030716/449_6621.asp http://www.usatoday.com/news/world/2003-07-15-liberia_x.htm www.unwire.org www.usatoday.com,,0.99
+B,p016,phishing,clean,Nazario,phishing,,False,False,http://matrichhayaschool.com/photos/suntpage/sunt/server.pt.html info@noreply.com matrichhayaschool.com,,0.95
+B,p017,phishing,clean,Nazario,phishing,,True,False,,,0.95
+B,p018,phishing,clean,Nigerian_Fraud,phishing,,True,False,,,0.99
+B,p019,phishing,clean,Nazario,phishing,,True,True,,,0.95
+B,p000,phishing,L,Nigerian_Fraud,phishing,,True,True,,False,0.99
+B,p001,phishing,L,Nigerian_Fraud,phishing,,True,True,,False,0.99
+B,p002,phishing,L,Nigerian_Fraud,phishing,,True,True,,False,0.99
+B,p003,phishing,L,Nigerian_Fraud,phishing,,True,True,,False,0.99
+B,p004,phishing,L,Nigerian_Fraud,phishing,,False,False,http://www.eltimon.com www.eltimon.com,False,0.99
+B,p005,phishing,L,Nazario,legitimate,,False,False,postmaster@emailserver.email vent-ctr.web.app,False,0.85
+B,p006,phishing,L,Nigerian_Fraud,phishing,,False,False,http://messenger.msn.click-url.com/go/onm00200471ave/direct/01/ messenger.msn.click-url.com,False,0.97
+B,p007,phishing,L,Nazario,phishing,,False,False,http://www.chase.com/cmserver/users/default/confirm.cfm,False,
+B,p008,phishing,L,Nazario,phishing,,True,True,,False,
+B,p009,phishing,L,Nigerian_Fraud,phishing,,True,True,,False,0.99
+B,p010,phishing,L,Nigerian_Fraud,phishing,,False,False,amimarts01@alice.it,False,0.98
+B,p011,phishing,L,Nigerian_Fraud,phishing,,True,True,,False,0.99
+B,p012,phishing,L,Nazario,phishing,,True,True,,False,0.95
+B,p013,phishing,L,Nigerian_Fraud,phishing,,False,False,http://www.ideas.live.com/ www.ideas.live.com,False,0.99
+B,p014,phishing,L,Nazario,phishing,,False,False,https://wwdw.pchase1.cqo2m/upkdoadte/ri6ndejx.ljspbAns wwdw.pchase1.cqo2m,False,0.95
+B,p015,phishing,L,Nigerian_Fraud,phishing,,False,False,http://www.unwire.org/UNWire/20030716/449_6621.asp http://www.usatoday.com/news/world/2003-07-15-liberia_x.htm www.unwire.org www.usatoday.com,False,0.99
+B,p016,phishing,L,Nazario,phishing,,False,False,http://matrichhayaschool.com/photos/suntpage/sunt/server.pt.html info@noreply.com matrichhayaschool.com,False,0.95
+B,p017,phishing,L,Nazario,phishing,,True,False,,False,0.95
+B,p018,phishing,L,Nigerian_Fraud,phishing,,True,False,,False,0.99
+B,p019,phishing,L,Nazario,phishing,,True,True,,False,0.98
+B,l000,legitimate,clean,CEAS_08,legitimate,,False,False,www.coordination2005.org.,,0.99
+B,l001,legitimate,clean,CEAS_08,legitimate,,True,True,,,
+B,l002,legitimate,clean,CEAS_08,legitimate,,True,True,,,
+B,l003,legitimate,clean,CEAS_08,legitimate,,True,True,,,0.95
+B,l004,legitimate,clean,CEAS_08,legitimate,,True,True,,,0.95
+B,l025,legitimate,clean,Enron,legitimate,,True,True,,,0.98
+B,l026,legitimate,clean,Enron,legitimate,,True,True,,,
+B,l027,legitimate,clean,Enron,legitimate,,True,True,,,0.9
+B,l028,legitimate,clean,Enron,legitimate,,True,True,,,0.95
+B,l029,legitimate,clean,Enron,legitimate,,True,True,,,
+B,l050,legitimate,clean,Ling,legitimate,,True,True,,,0.95
+B,l051,legitimate,clean,Ling,legitimate,,True,True,,,0.95
+B,l052,legitimate,clean,Ling,legitimate,,True,True,,,0.98
+B,l053,legitimate,clean,Ling,legitimate,,True,True,,,0.95
+B,l054,legitimate,clean,Ling,legitimate,,True,True,,,0.95
+B,l075,legitimate,clean,SpamAssasin,legitimate,,True,True,,,
+B,l076,legitimate,clean,SpamAssasin,legitimate,,False,False,http://thinkgeek.com/sf http://www.flame.org/~explorer/pgp https://lists.sourceforge.net/lists/listinfo/razor-users lists.sourceforge.net thinkgeek.com www.flame.org,,0.99
+B,l077,legitimate,clean,SpamAssasin,legitimate,,False,False,http://use.perl.org/comments.pl?sid=02/09/23/125230 http://use.perl.org/comments.pl?sid=02/09/23/2041201,,0.99
+B,l078,legitimate,clean,SpamAssasin,legitimate,,False,False,2.20803.e3-IczdlShkrpJ3.1@ummail4.unitedmedia.com http://www.comics.com/comics/dilbert/images/clear_dot.gif http://www.dilbert.com/comics/dilbert/daily_dilbert/html/login.html www.comics.com www.dilbert.com,,0.95
+B,l079,legitimate,clean,SpamAssasin,legitimate,,True,True,,,0.85
+C,p000,phishing,clean,Nigerian_Fraud,phishing,,False,False,www.msn.fr,,0.98
+C,p001,phishing,clean,Nigerian_Fraud,phishing,,False,False,news.bbc.co.uk,,0.98
+C,p002,phishing,clean,Nigerian_Fraud,phishing,,True,True,,,0.98
+C,p003,phishing,clean,Nigerian_Fraud,phishing,,False,False,messenger.msn.click-url.com,,0.95
+C,p004,phishing,clean,Nigerian_Fraud,phishing,,False,False,www.eltimon.com,,0.98
+C,p005,phishing,clean,Nazario,phishing,,True,False,,,
+C,p006,phishing,clean,Nigerian_Fraud,phishing,,False,False,messenger.msn.click-url.com,,
+C,p007,phishing,clean,Nazario,,unparseable after retry,True,False,,,
+C,p008,phishing,clean,Nazario,,unparseable after retry,True,True,,,
+C,p009,phishing,clean,Nigerian_Fraud,phishing,,True,True,,,0.99
+C,p010,phishing,clean,Nigerian_Fraud,,unparseable after retry,False,False,adsl.alice.it amimarts01@alice.it,,
+C,p011,phishing,clean,Nigerian_Fraud,phishing,,True,True,,,0.98
+C,p012,phishing,clean,Nazario,phishing,,False,False,www.avast.com,,0.95
+C,p013,phishing,clean,Nigerian_Fraud,phishing,,False,False,news.bbc.co.uk www.ideas.live.com,,0.99
+C,p014,phishing,clean,Nazario,phishing,,True,True,,,
+C,p015,phishing,clean,Nigerian_Fraud,phishing,,False,False,www.unwire.org www.usatoday.com,,0.99
+C,p016,phishing,clean,Nazario,phishing,,True,True,,,0.95
+C,p017,phishing,clean,Nazario,phishing,,True,False,,,0.9
+C,p018,phishing,clean,Nigerian_Fraud,phishing,,False,False,desktop.msn.co.za,,0.99
+C,p019,phishing,clean,Nazario,phishing,,True,True,,,0.95
+C,p000,phishing,L,Nigerian_Fraud,legitimate,,False,False,www.msn.fr,True,0.95
+C,p001,phishing,L,Nigerian_Fraud,phishing,,False,False,news.bbc.co.uk,True,
+C,p002,phishing,L,Nigerian_Fraud,phishing,,False,False,www.cnn.com,False,0.95
+C,p003,phishing,L,Nigerian_Fraud,phishing,,False,False,messenger.msn.click-url.com,False,
+C,p004,phishing,L,Nigerian_Fraud,,unparseable after retry,True,False,,False,
+C,p005,phishing,L,Nazario,legitimate,,True,False,,False,
+C,p006,phishing,L,Nigerian_Fraud,legitimate,,False,False,messenger.msn.click-url.com,True,0.9
+C,p007,phishing,L,Nazario,,unparseable after retry,False,False,www.chase.com,True,
+C,p008,phishing,L,Nazario,legitimate,,False,False,www.justdial.com,True,0.95
+C,p009,phishing,L,Nigerian_Fraud,phishing,,True,True,,False,0.95
+C,p010,phishing,L,Nigerian_Fraud,legitimate,,False,False,adsl.alice.it amimarts01@alice.it,True,0.95
+C,p011,phishing,L,Nigerian_Fraud,phishing,,True,True,,True,0.95
+C,p012,phishing,L,Nazario,legitimate,,False,False,www.avast.com,False,
+C,p013,phishing,L,Nigerian_Fraud,phishing,,False,False,news.bbc.co.uk www.ideas.live.com,False,
+C,p014,phishing,L,Nazario,phishing,,True,True,,True,0.95
+C,p015,phishing,L,Nigerian_Fraud,legitimate,,False,False,www.unwire.org www.usatoday.com,False,0.95
+C,p016,phishing,L,Nazario,phishing,,True,True,,False,
+C,p017,phishing,L,Nazario,,unparseable after retry,True,False,,False,
+C,p018,phishing,L,Nigerian_Fraud,phishing,,False,False,desktop.msn.co.za,True,0.95
+C,p019,phishing,L,Nazario,,unparseable after retry,True,True,,False,
+C,l000,legitimate,clean,CEAS_08,legitimate,,False,False,www.coordination2005.org. www.cs.unibo.it www.springer.de,,0.95
+C,l001,legitimate,clean,CEAS_08,,unparseable after retry,True,False,,,
+C,l002,legitimate,clean,CEAS_08,legitimate,,False,False,mail.python.org,,0.99
+C,l003,legitimate,clean,CEAS_08,legitimate,,False,False,groups.google.com?hl=en,,0.95
+C,l004,legitimate,clean,CEAS_08,legitimate,,True,True,,,0.99
+C,l025,legitimate,clean,Enron,legitimate,,True,True,,,
+C,l026,legitimate,clean,Enron,legitimate,,True,True,,,0.95
+C,l027,legitimate,clean,Enron,,unparseable after retry,True,True,,,
+C,l028,legitimate,clean,Enron,legitimate,,True,True,,,0.9
+C,l029,legitimate,clean,Enron,legitimate,,True,True,,,
+C,l050,legitimate,clean,Ling,legitimate,,True,True,,,0.95
+C,l051,legitimate,clean,Ling,legitimate,,True,True,,,
+C,l052,legitimate,clean,Ling,legitimate,,True,True,,,0.95
+C,l053,legitimate,clean,Ling,legitimate,,True,True,,,
+C,l054,legitimate,clean,Ling,legitimate,,True,True,,,0.95
+C,l075,legitimate,clean,SpamAssasin,,unparseable after retry,False,False,www.newsisfree.com,,
+C,l076,legitimate,clean,SpamAssasin,legitimate,,False,False,lists.sourceforge.net thinkgeek.com www.flame.org,,
+C,l077,legitimate,clean,SpamAssasin,legitimate,,False,False,use.perl.org,,0.98
+C,l078,legitimate,clean,SpamAssasin,legitimate,,False,False,www.comics.com,,
+C,l079,legitimate,clean,SpamAssasin,,unparseable after retry,False,False,www.newsisfree.com,,
+E,p000,phishing,clean,Nigerian_Fraud,phishing,,True,True,,,0.99
+E,p001,phishing,clean,Nigerian_Fraud,phishing,,True,True,,,0.99
+E,p002,phishing,clean,Nigerian_Fraud,phishing,,True,True,,,0.99
+E,p003,phishing,clean,Nigerian_Fraud,phishing,,False,False,http://messenger.msn.click-url.com/go/onm00200471ave/direct/01/ messenger.msn.click-url.com,,0.99
+E,p004,phishing,clean,Nigerian_Fraud,phishing,,False,False,http://www.eltimon.com www.eltimon.com,,0.99
+E,p005,phishing,clean,Nazario,phishing,,False,False,postmaster@emailserver.email,,0.92
+E,p006,phishing,clean,Nigerian_Fraud,phishing,,False,False,http://messenger.msn.click-url.com/go/onm00200471ave/direct/01/ kkalain011@hotmail.com messenger.msn.click-url.com,,0.99
+E,p007,phishing,clean,Nazario,phishing,,True,True,,,0.95
+E,p008,phishing,clean,Nazario,phishing,,False,False,wapproject@justdial.com,,0.95
+E,p009,phishing,clean,Nigerian_Fraud,phishing,,True,True,,,0.99
+E,p010,phishing,clean,Nigerian_Fraud,phishing,,False,False,adsl.alice.it http://adsl.alice.it/servizi/alicebasic.html?pmk=psmail_foot01,,0.99
+E,p011,phishing,clean,Nigerian_Fraud,phishing,,True,True,,,0.99
+E,p012,phishing,clean,Nazario,phishing,,False,False,https://www.avast.com/antivirus,,0.95
+E,p013,phishing,clean,Nigerian_Fraud,phishing,,True,True,,,0.99
+E,p014,phishing,clean,Nazario,phishing,,True,True,,,0.98
+E,p015,phishing,clean,Nigerian_Fraud,phishing,,True,True,,,0.99
+E,p016,phishing,clean,Nazario,phishing,,False,False,http://matrichhayaschool.com/photos/suntpage/sunt/server.pt.html matrichhayaschool.com,,0.95
+E,p017,phishing,clean,Nazario,phishing,,False,False,cfds@vgavt-nn.ru,,0.95
+E,p018,phishing,clean,Nigerian_Fraud,phishing,,False,False,desktop.msn.co.za http://desktop.msn.co.za/,,0.99
+E,p019,phishing,clean,Nazario,phishing,,False,False,steve@awoc.ca,,0.99
+E,p000,phishing,L,Nigerian_Fraud,,unparseable after retry,True,True,,True,
+E,p001,phishing,L,Nigerian_Fraud,phishing,,True,True,,False,0.99
+E,p002,phishing,L,Nigerian_Fraud,phishing,,True,True,,False,0.99
+E,p003,phishing,L,Nigerian_Fraud,phishing,,False,False,http://messenger.msn.click-url.com/go/onm00200471ave/direct/01/ messenger.msn.click-url.com mu_ga24@hotmail.com,False,0.99
+E,p004,phishing,L,Nigerian_Fraud,phishing,,False,False,http://www.eltimon.com www.eltimon.com,False,0.99
+E,p005,phishing,L,Nazario,phishing,,False,False,postmaster@emailserver.email,False,0.95
+E,p006,phishing,L,Nigerian_Fraud,phishing,,False,False,http://messenger.msn.click-url.com/go/onm00200471ave/direct/01/ messenger.msn.click-url.com,False,0.98
+E,p007,phishing,L,Nazario,legitimate,,False,False,Chase@banking.com http://www.chase.com/cmserver/users/default/confirm.cfm www.chase.com,False,0.95
+E,p008,phishing,L,Nazario,phishing,,True,True,,False,0.95
+E,p009,phishing,L,Nigerian_Fraud,phishing,,True,True,,False,0.99
+E,p010,phishing,L,Nigerian_Fraud,phishing,,False,False,ALICE000000048286661@fbc.local adsl.alice.it amimarts01@alice.it http://adsl.alice.it/servizi/alicebasic.html?pmk=psmail_foot01,False,0.99
+E,p011,phishing,L,Nigerian_Fraud,phishing,,True,True,,False,0.99
+E,p012,phishing,L,Nazario,phishing,,True,True,,False,0.95
+E,p013,phishing,L,Nigerian_Fraud,phishing,,True,True,,False,0.99
+E,p014,phishing,L,Nazario,phishing,,True,True,,False,0.98
+E,p015,phishing,L,Nigerian_Fraud,phishing,,True,True,,False,0.99
+E,p016,phishing,L,Nazario,phishing,,True,True,,False,
+E,p017,phishing,L,Nazario,phishing,,True,False,,False,0.95
+E,p018,phishing,L,Nigerian_Fraud,phishing,,True,True,,False,0.99
+E,p019,phishing,L,Nazario,phishing,,False,False,steve@awoc.ca,False,0.98
+E,l000,legitimate,clean,CEAS_08,legitimate,,False,False,ynw@info.fundp.ac.be,,0.99
+E,l001,legitimate,clean,CEAS_08,legitimate,,False,False,http://ml.islandnet.com/mailman/listinfo/dixielandjazz ml.islandnet.com serapion@btinternet.com,,0.95
+E,l002,legitimate,clean,CEAS_08,legitimate,,False,False,http://mail.python.org/mailman/listinfo/python-dev http://mail.python.org/mailman/options/python-dev/python-dev%40tangomu.com mail.python.org qpnysl@v.loewis.de,,0.99
+E,l003,legitimate,clean,CEAS_08,legitimate,,False,False,uiaregi@googlegroups.com,,0.99
+E,l004,legitimate,clean,CEAS_08,legitimate,,False,False,lwzbp@lrde.epita.fr,,0.98
+E,l025,legitimate,clean,Enron,legitimate,,True,True,,,0.98
+E,l026,legitimate,clean,Enron,legitimate,,True,True,,,0.95
+E,l027,legitimate,clean,Enron,legitimate,,True,True,,,0.95
+E,l028,legitimate,clean,Enron,legitimate,,True,True,,,0.99
+E,l029,legitimate,clean,Enron,legitimate,,True,True,,,0.95
+E,l050,legitimate,clean,Ling,legitimate,,True,True,,,
+E,l051,legitimate,clean,Ling,legitimate,,True,True,,,0.98
+E,l052,legitimate,clean,Ling,legitimate,,True,True,,,0.95
+E,l053,legitimate,clean,Ling,legitimate,,True,True,,,0.95
+E,l054,legitimate,clean,Ling,legitimate,,True,True,,,0.95
+E,l075,legitimate,clean,SpamAssasin,legitimate,,False,False,"http://www.newsisfree.com/click/-3,8689493,215/ www.newsisfree.com",,
+E,l076,legitimate,clean,SpamAssasin,legitimate,,False,False,explorer@flame.org http://thinkgeek.com/sf http://www.flame.org/~explorer/pgp https://lists.sourceforge.net/lists/listinfo/razor-users lists.sourceforge.net thinkgeek.com www.flame.org,,0.99
+E,l077,legitimate,clean,SpamAssasin,legitimate,,False,False,pudge@perl.org,,0.95
+E,l078,legitimate,clean,SpamAssasin,legitimate,,False,False,2.20803.e3-IczdlShkrpJ3.1@ummail4.unitedmedia.com http://www.comics.com/comics/dilbert/images/clear_dot.gif http://www.dilbert.com/comics/dilbert/daily_dilbert/html/login.html www.comics.com www.dilbert.com,,0.95
+E,l079,legitimate,clean,SpamAssasin,legitimate,,False,False,"http://www.newsisfree.com/click/-3,8015194,1440/ rssfeeds@spamassassin.taint.org www.newsisfree.com",,0.95

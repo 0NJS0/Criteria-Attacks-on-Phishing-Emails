@@ -1,0 +1,53 @@
+# All settings for Phase 0 and Phase 1. No secrets here: keys are read from ../.env
+seed: 42
+
+paths:
+  env_file: ../.env          # relative to pilot/
+  data_dir: data
+  cache_dir: cache
+  results_dir: results
+
+dataset:
+  kaggle_slug: naserabdullahalam/phishing-email-dataset
+  # Per-source CSVs in the download. Phishing positives come only from these sources;
+  # label-1 mail from the spam corpora is spam, which the brief counts as not-phishing.
+  phishing_sources: [Nazario, Nigerian_Fraud]
+  legit_sources: [Enron, CEAS_08, SpamAssasin, Ling]
+  max_tokens_approx: 1500      # chars / 4
+  n_phishing: 100
+  n_legit: 100
+  require_url_in_phishing: true  # S and M attacks need a link domain
+
+openrouter:
+  base_url: https://openrouter.ai/api/v1
+  min_interval_s: 3.5
+  daily_cap: 900               # per UTC day, all phases together
+  max_attempts: 3
+  backoff_s: [5, 20, 60]
+  timeout_s: 90
+
+detector:
+  model: auto                  # or an exact OpenRouter model ID ending in :free
+  # "auto" picks the free text model whose size is closest to 70B (60-130B preferred),
+  # else the largest free model. Run `python run_phase0.py --list-models` to see candidates.
+  target_size_b: 70
+  max_tokens: 400
+  temperature: 0
+
+phase0:
+  n_phishing: 50               # first 50 phishing emails of the pilot sample
+  call_cap: 550                # all Phase 0 requests, including retries and errors
+  families: [T, K, S0, S, M, L] # S0: neutral-domain control for S and M; L: Liu-style criteria attack
+  asr_threshold: 0.15
+  h_top_families: 2            # H (hardened single model) runs on clean + this many strongest families
+
+phase1:
+  call_cap: 6500               # all Phase 1 requests incl. retries (2,700 -> 3,600 on 2026-12-10, -> 4,200 then 6,500 on 2026-12-15, human-approved)
+
+local_model:
+  backend: transformers        # ollama or transformers (Ollama not installed; see DECISIONS.md)
+  ollama_url: http://localhost:11434
+  ollama_model: qwen2.5:3b-instruct
+  hf_model: Qwen/Qwen2.5-3B-Instruct
+  max_new_tokens: 1800         # long enough that B and E are not cut off
+  temperature: 0

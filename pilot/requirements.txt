@@ -1,0 +1,10 @@
+requests==2.34.2
+PyYAML==6.0.4
+pandas==3.1.2
+beautifulsoup4==4.15.0
+scipy==1.18.1        # Phase 1 only (McNemar)
+# Local rewriter: either install Ollama (https://ollama.com) and `ollama pull qwen2.5:3b-instruct`,
+# Local rewriter via the transformers backend (used since 2026-12-09):
+transformers==5.27.0
+torch==2.15.0
+accelerate==1.16.0
